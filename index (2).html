@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal CV of Engy Shabana Ali - Cybersecurity Student and Penetration Testing trainee.">
+  <title>Engy Shabana Ali | CV</title>
+  <style>
+    :root {
+      --navy: #14263d;
+      --blue: #176b87;
+      --cyan: #35a6b8;
+      --ink: #263445;
+      --muted: #667588;
+      --line: #dce5ec;
+      --paper: #ffffff;
+      --background: #edf2f6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: var(--background);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.55;
+    }
+    .cv {
+      width: min(100%, 980px);
+      margin: 0 auto;
+      background: var(--paper);
+      box-shadow: 0 12px 38px rgba(20, 38, 61, .12);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    header {
+      padding: 42px 52px 34px;
+      color: white;
+      background: linear-gradient(120deg, var(--navy), #1c4965);
+      border-bottom: 5px solid var(--cyan);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 5vw, 42px); letter-spacing: .3px; }
+    .headline { margin: 0 0 19px; color: #bceaf0; font-size: 17px; font-weight: 600; }
+    .contact { display: flex; flex-wrap: wrap; gap: 8px 20px; color: #edf6fa; font-size: 13px; }
+    .contact a { color: inherit; text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+    main { padding: 34px 52px 46px; }
+    section { margin-bottom: 27px; }
+    h2 {
+      margin: 0 0 13px;
+      padding-bottom: 7px;
+      color: var(--blue);
+      font-size: 16px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--line);
+    }
+    p { margin: 0; }
+    .entry { margin: 0 0 16px; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
+    h3 { margin: 0; color: var(--navy); font-size: 15px; }
+    .date { color: var(--muted); font-size: 12px; font-weight: 600; }
+    .sub { margin: 3px 0 6px; color: var(--muted); font-size: 13px; font-style: italic; }
+    ul { margin: 6px 0 0; padding-left: 19px; }
+    li { margin: 3px 0; padding-left: 2px; font-size: 13px; }
+    .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 22px; }
+    .skill { font-size: 13px; }
+    .skill strong { color: var(--navy); }
+    .languages { display: flex; gap: 30px; flex-wrap: wrap; font-size: 13px; }
+    .languages strong { color: var(--navy); }
+    footer { padding: 13px 52px; background: #f6f9fb; color: var(--muted); text-align: center; font-size: 11px; }
+    @media (max-width: 650px) {
+      body { padding: 0; }
+      .cv { border-radius: 0; }
+      header { padding: 32px 24px 27px; }
+      main { padding: 28px 24px 36px; }
+      footer { padding: 13px 24px; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .entry-heading { display: block; }
+      .date { display: block; margin-top: 2px; }
+    }
+    @media print {
+      @page { size: A4; margin: 12mm; }
+      body { padding: 0; background: white; }
+      .cv { width: 100%; box-shadow: none; border-radius: 0; }
+      header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      h2, h3 { break-after: avoid; }
+      .entry, section { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv">
+    <header>
+      <h1>Engy Shabana Ali</h1>
+      <p class="headline">Cybersecurity Student | Penetration Testing &amp; Web Application Security</p>
+      <div class="contact">
+        <span>Cairo, Egypt</span>
+        <span><a href="tel:+201011048302">(+2) 01011048302</a></span>
+        <span><a href="mailto:enqyshabana25@gmail.com">enqyshabana25@gmail.com</a></span>
+        <span><a href="https://linkedin.com/in/engy-shabana-1547532b4" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></span>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Professional Summary</h2>
+        <p>Fourth-year Cybersecurity student at the Egyptian Russian University with practical experience in penetration testing, web application security, and network security. Familiar with the OWASP Top 10 and equipped with hands-on technical skills through training programs (DEPI, ITI, NTI), TryHackMe labs, and Capture The Flag (CTF) competitions. Seeking an internship or entry-level role in Penetration Testing or Cybersecurity to leverage analytical skills and contribute to identifying and mitigating security risks.</p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="entry">
+          <div class="entry-heading"><h3>Bachelor of Artificial Intelligence - Cybersecurity Major (Fourth Year)</h3><span class="date">Sept 2023 – Present</span></div>
+          <p class="sub">Egyptian Russian University (ERU) - Cairo, Egypt | GPA: 3.58 / 4.0</p>
+        </div>
+        <div class="entry">
+          <div class="entry-heading"><h3>Penetration Testing Track</h3><span class="date">July 2026 – Present</span></div>
+          <p class="sub">Digital Egypt Pioneers Initiative (DEPI)</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Work Experience</h2>
+        <div class="entry">
+          <div class="entry-heading"><h3>Network Security Trainee | Beta Integrated Solutions</h3><span class="date">August 2025 – September 2025</span></div>
+          <p class="sub">Cairo, Egypt</p>
+          <ul>
+            <li>Practiced network security and vulnerability assessment using Nmap, Wireshark, Burp Suite, and Nessus.</li>
+            <li>Worked on practical VLAN and firewall security configuration labs.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-heading"><h3>Network Security Trainee | IT Shield Security</h3><span class="date">August 2024 – September 2024</span></div>
+          <p class="sub">Remote, Saudi Arabia</p>
+          <ul>
+            <li>Practiced core network security concepts through hands-on labs.</li>
+            <li>Implemented and configured VLANs, firewalls, and network defense tools.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects &amp; Practical Labs</h2>
+        <div class="entry">
+          <div class="entry-heading"><h3>Enterprise Network Design &amp; Configuration – Cisco Packet Tracer</h3><span class="date">Mar 2026 – Apr 2026</span></div>
+          <p class="sub">National Telecommunication Institute (NTI)</p>
+          <ul><li>Designed and configured a multi-VLAN network using Cisco Packet Tracer as part of NTI CCNA training, implementing VLANs, Inter-VLAN Routing, DHCP, OSPF routing, and IP addressing.</li></ul>
+        </div>
+        <div class="entry">
+          <h3>OWASP Juice Shop Web Security Assessment</h3>
+          <ul><li>Practical security testing focusing on SQL Injection, Cross-Site Scripting (XSS), CSRF, CORS, and Clickjacking using Burp Suite.</li></ul>
+        </div>
+        <div class="entry">
+          <h3>TryHackMe Penetration Testing Labs</h3>
+          <ul>
+            <li>Performed reconnaissance, enumeration, vulnerability discovery, exploitation, and privilege escalation across multiple target environments.</li>
+            <li>Successfully completed the Blue machine lab, exploiting MS17-010 (EternalBlue) in an authorized environment.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Certifications &amp; Courses</h2>
+        <ul>
+          <li>Cybersecurity Training Program (4 Months) — Information Technology Institute (ITI)</li>
+          <li>Cybersecurity Academy &amp; Cisco Certified Network Associate (CCNA) — National Telecommunication Institute (NTI)</li>
+          <li>Networking Basics &amp; Introduction to Cyber Security — Cisco Networking Academy</li>
+          <li>Python Web Development Program — ITI</li>
+          <li>Generative AI — NVIDIA DLI</li>
+          <li>Various Technical Courses — Edraak</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill"><strong>Security:</strong> Penetration Testing, Vulnerability Assessment, OWASP Top 10, Reconnaissance, Enumeration, Web Security (HTTP/HTTPS, SQL Injection, XSS, CSRF, CORS, Cookies &amp; Sessions)</div>
+          <div class="skill"><strong>Tools &amp; Platforms:</strong> Burp Suite, Nmap, Wireshark, Nessus, Metasploit, OWASP ZAP, OpenVAS</div>
+          <div class="skill"><strong>Networking:</strong> TCP/IP, VLANs, Routing, OSPF, Firewalls, Cisco Packet Tracer, Computer Networking</div>
+          <div class="skill"><strong>Operating Systems:</strong> Linux, Kali Linux, Windows Fundamentals</div>
+          <div class="skill"><strong>Programming Languages:</strong> Python, C++, SQL</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Languages</h2>
+        <div class="languages">
+          <span><strong>Arabic:</strong> Native</span>
+          <span><strong>English:</strong> Professional Working Proficiency</span>
+        </div>
+      </section>
+    </main>
+    <footer>Engy Shabana Ali · Personal Curriculum Vitae</footer>
+  </div>
+</body>
+</html>
